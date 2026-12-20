@@ -1,6 +1,6 @@
 # UNITER OS 0.1 — Bare-Metal x86_64 Kernel
 
-UNITER OS 0.2 is a real, freestanding, bootable x86_64 operating system kernel written from scratch in C and GNU assembly. It boots directly from BIOS with zero host OS, zero libc, and zero simulation.
+UNITER OS 0.1 is a real, freestanding, bootable x86_64 operating system kernel written from scratch in C and GNU assembly. It boots directly from BIOS with zero host OS, zero libc, and zero simulation.
 
 ## Boot Artifacts
 
